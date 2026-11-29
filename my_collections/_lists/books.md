@@ -254,5 +254,6 @@ categories: note list
 | *22* | The Easy Life | Marguerite Duras | French | Emma Ramadan & Olivia Baes | 🇫🇷 |
 | *23* | The Imagination of an Insurrection | William Irwin Thompson | English | | 🇺🇸 |
 | *24* | Maria | Mary Wollstonecraft | English | | 🇬🇧 |
+| *25* | Conversation | Theodore Zeldin | English | | 🇬🇧 |
 
 {% include commentTemplate.md %}
