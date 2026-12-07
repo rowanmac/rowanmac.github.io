@@ -15,6 +15,7 @@ permalink: /about/
 
 # Status
 Rowan is:
+- 7/12/2026 Going to invigilate exams in Trinity, feeling a little lost and looking forward to going home for Christmas soon.
 - 11/11/2026 Renting a room in a nice Georgian house in south Dublin, applying for jobs and watching Sex and the City.
 - 18/10/2026 Getting ready to move to Dublin.
 - 10/09/2026 Catsitting.
