@@ -30,6 +30,6 @@ title: 'Paul Bew. Ancestral Voices in Irish Politics: Judging Dillon and Parnell
 title-short: Paul Bew. Ancestral Voices in Irish Politics
 type: article-journal
 volume: '65'
-workReviewed: Paul Bew. Ancestral Voices in Irish Politics Judging Dillon and Parnell
+workReviewed: Ancestral Voices in Irish Politics, Judging Dillon and Parnell
 ---
 {% include reviewPageTemplate.html %}

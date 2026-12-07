@@ -61,20 +61,6 @@ references:
   type: book
   URL: https://www.fourcourtspress.ie/books/2020/archives-of-the-tholsel-court-dublin
 
-- id: beetonParliamentPoliticsRevolutionary
-  abstract: Parliament and politics in revolutionary Britain and Ireland, 1640–60 considerably advances our understanding of Parliament’s place in seventeenth-century political culture and of the political practices which informed British and Irish political life between 1640 and 1660. Ten scholars offer a range of innovative perspectives on Parliament in the revolutionary era. Each chapter provides important historiographical interventions which cumulatively construct a new perspective on Parliament during the most tumultuous period of its history. Read together, the contributions to this volume demonstrate the benefits of returning to the study of parliamentary history with the lessons of recent scholarship in mind while also showing the value of reincorporating a focus on the institution of Parliament into discussions of the mid-seventeenth century. -- .
-  citation-key: beetonParliamentPoliticsRevolutionary
-  editor:
-    - family: Beeton
-      given: Alex
-  ISBN: 978-1-5261-9448-0
-  language: en
-  number-of-pages: '262'
-  publisher: Manchester University Press
-  source: Amazon
-  title: Parliament and politics in revolutionary Britain and Ireland, 1640–60
-  type: book
-
 - id: beetonParliamentPoliticsRevolutionary2026
   abstract: Parliament and politics in revolutionary Britain and Ireland, 1640–60 considerably advances our understanding of Parliament’s place in seventeenth-century political culture and of the political practices which informed British and Irish political life between 1640 and 1660. Ten scholars offer a range of innovative perspectives on Parliament in the revolutionary era. Each chapter provides important historiographical interventions which cumulatively construct a new perspective on Parliament during the most tumultuous period of its history. Read together, the contributions to this volume demonstrate the benefits of returning to the study of parliamentary history with the lessons of recent scholarship in mind while also showing the value of reincorporating a focus on the institution of Parliament into discussions of the mid-seventeenth century.
   accessed:
@@ -932,7 +918,7 @@ references:
     - year: 2026
       month: 1
   language: en
-  note: "review: true\nworkReviewed: Paul Bew. Ancestral Voices in Irish Politics: Judging Dillon and Parnell"
+  note: "review: true\nworkReviewed: Ancestral Voices in Irish Politics, Judging Dillon and Parnell"
   page: e118
   source: Cambridge University Press
   title: 'Paul Bew. Ancestral Voices in Irish Politics: Judging Dillon and Parnell Oxford: Oxford University Press, 2023. Pp. 256. $30.00 (cloth).'
