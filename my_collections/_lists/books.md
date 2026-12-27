@@ -256,6 +256,8 @@ categories: note list
 | *24* | Maria | Mary Wollstonecraft | English | | 🇬🇧 |
 | *25* | Conversation | Theodore Zeldin | English | | 🇬🇧 |
 | *26* | Mrs. Woolf and the servants | Alison Light | English | | 🇬🇧 |
-｜*27* ｜ Love’s Labour ｜ Stephen Grosz ｜ English | | 🇺🇸 |
+| *27* | Love’s Labour | Stephen Grosz | English | | 🇺🇸 |
+| *28* | A history of the Netherlands | Friso Wielenga | Dutch | Lynne Richards | 🇳🇱 |
+
 
 {% include commentTemplate.md %}
